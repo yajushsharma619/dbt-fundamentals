@@ -1,5 +1,6 @@
 {
   "recommendations": [
-    "dbtLabsInc.dbt"
+    "innoverio.vscode-dbt-power-user",
+    "samuelcolvin.jinjahtml"
   ]
 }

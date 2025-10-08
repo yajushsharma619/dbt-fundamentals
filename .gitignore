@@ -1,5 +1,38 @@
-
+# dbt specific
 target/
 dbt_modules/
+dbt_packages/
 logs/
 dbt_internal_packages/
+*.log
+
+# Credentials and sensitive files - NEVER commit these!
+.env
+*.p8
+*.pem
+*.key
+dbt_cloud.yml
+profiles.yml
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv
+*.egg-info/
+
+# OS files
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+
+# IDE
+.vscode/
+.idea/
+*.sublime-*
